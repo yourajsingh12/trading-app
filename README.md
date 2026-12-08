@@ -2,13 +2,20 @@
 
 A Flutter app for simulated stock trading with **Watchlists**, **Live Prices**, a **Buy/Sell Ticket** and **Holdings**. A mock market-data feed built into the app powers every price. There is no backend.
 
-> **Walkthrough video:** _add your Loom / screen-recording link here_
->
 > **Repository:** https://github.com/yourajsingh12/trading-app
+
+## 🎥 Walkthrough video
+
+A demo of every feature end to end: Watchlist, Live Prices, Buy/Sell Ticket and Holdings.
+
+▶️ **[Watch the walkthrough video](https://github.com/yourajsingh12/trading-app/raw/main/docs/walkthrough.mp4)** (MP4, ~38 MB · plays in the browser or downloads)
+
+File in repo: [`docs/walkthrough.mp4`](docs/walkthrough.mp4)
 
 ---
 
 ## Contents
+- [Walkthrough video](#-walkthrough-video)
 - [How to run](#how-to-run)
 - [Stack](#stack)
 - [Stocks](#stocks)
