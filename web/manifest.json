@@ -1,11 +1,11 @@
 {
-    "name": "trading_app",
-    "short_name": "trading_app",
+    "name": "Trading App",
+    "short_name": "Trading App",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "021 Trade - simulated trading app",
+    "description": "Trading App - simulated stock trading app",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
